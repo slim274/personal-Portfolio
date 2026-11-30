@@ -2,241 +2,420 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects - Ahmed Ibrahim</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- GLOBAL -->
-  <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Ahmed Ibrahim - DevOps Engineer and Cloud Infrastructure Projects">
 
-  <!-- PAGE -->
-  <link rel="stylesheet" href="project.css">
+    <title>Projects | Ahmed Ibrahim</title>
+
+    <!-- External Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="project.css">
 </head>
 
 <body>
 
-  <!-- NAVBAR (from style.css) -->
-  <header class="navbar">
+    <!-- NAVIGATION -->
+    <header class="navbar">
 
-    <div class="logo">Ahmed Ibrahim</div>
+        <a href="index.html" class="logo">Ahmed Ibrahim</a>
 
-    <div class="hamburger" onclick="toggleMenu(this)">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+            &#9776;
+        </button>
 
-    <nav class="nav-links" id="navMenu">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html" class="active">Projects</a>
-      <a href="contact.html">Contact</a>
+        <nav class="nav-links" id="navLinks">
 
-      <a href="https://www.linkedin.com/in/ahmed-ibrahim-b5865b402" target="_blank" class="mobile-only">LinkedIn</a>
-      <a href="assets/CV_Ahmed Ibrahim.docx.pdf" download class="resume-btn mobile-only">Download CV</a>
-    </nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
 
-    <div class="nav-right">
-      <a href="https://www.linkedin.com/in/ahmed-ibrahim-b5865b402" target="_blank">LinkedIn</a>
-      <a href="assets/CV_Ahmed Ibrahim.docx.pdf" download class="resume-btn">Download CV</a>
-    </div>
+            <a href="https://www.linkedin.com/in/ahmed-ibrahim-b5865b402"
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
 
-  </header>
+            <a href="assets/CV_Abiodun%20Ibrahim.docx.pdf"
+               class="download-cv"
+               download>
+                Download CV
+            </a>
 
-  <!-- PROJECT SECTION -->
-  <section class="projects">
+        </nav>
 
-    <h2>Selected Projects & Client Work</h2>
-
-    <p class="project-intro">
-      These projects showcase my ability to solve real-world business challenges using digital marketing,
-      SEO, content strategy, and web development.
-    </p>
+    </header>
 
 
-    <!-- PROJECT -->
-    <div class="project-row">
-      <img src="images/camel.png" alt="Camel Mobility EV Charging Platform">
+    <!-- PROJECTS SECTION -->
+    <main class="projects-section">
 
-      <div class="project-content">
-        <h3>Camel Mobility - EV Charging Management Platform</h3>
+        <div class="container">
 
-        <p>
-          Designed and developed a cloud-based EV Charging Management Platform that enables operators to manage charging
-          stations, RFID cards, customer wallets, charging sessions, and payments from a centralized dashboard. The
-          platform features real-time charger monitoring, secure wallet transactions, Paystack payment integration,
-          role-based administration, and a scalable backend architecture designed for OCPP-enabled charging
-          infrastructure and AWS deployment.
-        </p>
+            <!-- INTRODUCTION -->
+            <div class="section-heading">
 
-        <div class="stack">
-          <span>React.js</span>
-          <span>NestJS</span>
-          <span>Node.js</span>
-          <span>PostgreSQL</span>
-          <span>Prisma ORM</span>
-          <span>OCPP Integration</span>
-          <span>RFID/NFC</span>
-          <span>Paystack API</span>
-          <span>Docker</span>
-          <span>AWS</span>
-          <span>REST API</span>
+                <h1>DevOps & Cloud Infrastructure Projects</h1>
+
+                <p>
+                    A selection of hands-on projects demonstrating my experience
+                    in cloud infrastructure provisioning, CI/CD automation,
+                    containerization, orchestration, infrastructure monitoring
+                    and deployment automation across AWS and Microsoft Azure.
+                </p>
+
+            </div>
+
+
+            <!-- PROJECT 1: SPRING PETCLINIC -->
+            <div class="project-row">
+
+                <div class="project-visual">
+                    AWS EKS<br>
+                    MICROSERVICES
+                </div>
+
+                <div class="project-content">
+
+                    <h2>
+                        Spring PetClinic Microservices Deployment – AWS EKS
+                    </h2>
+
+                    <p>
+                        Collaborated on a team capstone project to deploy an
+                        eight-service Spring Boot microservices application on
+                        Amazon EKS. Contributed to Docker containerization and
+                        CI/CD automation using GitHub Actions, Trivy and Amazon
+                        ECR. Worked with Terraform, Kubernetes, Helm and Argo CD
+                        to support infrastructure provisioning and GitOps-based
+                        deployments. Also contributed to monitoring and
+                        observability using Prometheus and Grafana. Served as
+                        Scrum Master, coordinating sprint planning and task delivery.
+                    </p>
+
+                    <div class="stack">
+                        <span>AWS</span>
+                        <span>Amazon EKS</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Terraform</span>
+                        <span>GitHub Actions</span>
+                        <span>Amazon ECR</span>
+                        <span>Trivy</span>
+                        <span>Helm</span>
+                        <span>Argo CD</span>
+                        <span>Prometheus</span>
+                        <span>Grafana</span>
+                        <span>GitOps</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="https://github.com/petclinic-project/PETCLINIC-GROUP7-PROJECT"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            AWS EKS Deployment Repository ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 2: NYSC CDS PLATFORM -->
+            <div class="project-row">
+
+                <div class="project-visual">
+                    NYSC CDS<br>
+                    MANAGEMENT
+                </div>
+
+                <div class="project-content">
+
+                    <h2>
+                        NYSC CDS Management Platform – Containerization & Infrastructure
+                    </h2>
+
+                    <p>
+                        Designed and developed a web-based platform to digitize
+                        and streamline NYSC Community Development Service
+                        activities. The platform manages Corps Member registration,
+                        CDS group assignments, attendance tracking, document
+                        verification, announcements and reporting.
+                    </p>
+
+                    <p>
+                        Containerized the application environment using Docker
+                        and Docker Compose, with PostgreSQL for relational data
+                        management and Redis for application-level services.
+                        Implemented container health checks and supported
+                        infrastructure monitoring.
+                    </p>
+
+                    <div class="stack">
+                        <span>Docker</span>
+                        <span>Docker Compose</span>
+                        <span>PostgreSQL</span>
+                        <span>Redis</span>
+                        <span>Linux</span>
+                        <span>Containerization</span>
+                        <span>Health Checks</span>
+                        <span>Infrastructure Management</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="https://github.com/slim274/nysc-cds-platform"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            GitHub Repository ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 3: MULTI-CLOUD THREE-TIER INFRASTRUCTURE -->
+            <div class="project-row">
+
+                <div class="project-visual">
+                    MULTI-CLOUD<br>
+                    AWS & AZURE
+                </div>
+
+                <div class="project-content">
+
+                    <h2>
+                        Multi-Cloud Three-Tier Book Review Infrastructure – AWS & Azure
+                    </h2>
+
+                    <p>
+                        Designed and implemented three-tier cloud infrastructure
+                        for a Book Review application across AWS and Microsoft
+                        Azure. On AWS, used modular Terraform to provision VPC
+                        networking, public and private subnets, security groups,
+                        Application Load Balancers, EC2 instances and Amazon RDS
+                        MySQL. On Azure, configured a Virtual Network with six
+                        subnets, Network Security Groups, web and application
+                        virtual machines, load balancers and Azure Database for
+                        MySQL Flexible Server. Implemented network segmentation
+                        and tier-to-tier communication.
+                    </p>
+
+                    <div class="stack">
+                        <span>AWS</span>
+                        <span>Microsoft Azure</span>
+                        <span>Terraform</span>
+                        <span>VPC</span>
+                        <span>Azure VNet</span>
+                        <span>EC2</span>
+                        <span>Azure Virtual Machines</span>
+                        <span>Application Load Balancer</span>
+                        <span>Amazon RDS</span>
+                        <span>MySQL</span>
+                        <span>Infrastructure as Code</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="https://github.com/slim274/AWS-Three-Tier-Book-Review-Terraform"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            AWS – Terraform ↗
+                        </a>
+
+                        <a
+                            href="https://github.com/slim274/azure-three-tier-book-review"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            Azure Infrastructure ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 4: AZURE DEVOPS CI/CD -->
+            <div class="project-row">
+
+                <div class="project-visual">
+                    AZURE DEVOPS<br>
+                    CI/CD
+                </div>
+
+                <div class="project-content">
+
+                    <h2>
+                        Azure DevOps CI/CD Pipelines & Self-Hosted Linux Agent
+                    </h2>
+
+                    <p>
+                        Configured an Ubuntu-based self-hosted Linux build agent
+                        for Azure DevOps and prepared a YAML-based CI/CD workflow
+                        for the EpicBook application. Used Terraform to define
+                        Azure infrastructure and Ansible to automate server
+                        configuration, dependency installation, Nginx setup
+                        and application deployment tasks.
+                    </p>
+
+                    <p>
+                        Completed local Terraform validation and Ansible syntax
+                        checks. Azure infrastructure provisioning and remote
+                        deployment remain outstanding.
+                    </p>
+
+                    <div class="stack">
+                        <span>Microsoft Azure</span>
+                        <span>Azure DevOps</span>
+                        <span>Ubuntu Linux</span>
+                        <span>YAML</span>
+                        <span>CI/CD</span>
+                        <span>Terraform</span>
+                        <span>Ansible</span>
+                        <span>Nginx</span>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="https://github.com/slim274/epicbook-terraform-ansible"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            Terraform & Ansible Repository ↗
+                        </a>
+
+                        <a
+                            href="https://github.com/slim274/azure-epicbook-monolithic-app"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            EpicBook Azure Deployment ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT 5: AGENTIC AI AWS AUTOMATION -->
+            <div class="project-row">
+
+                <div class="project-visual">
+                    AGENTIC AI<br>
+                    AWS AUTOMATION
+                </div>
+
+                <div class="project-content">
+
+                    <h2>
+                        Agentic AI-Assisted AWS Infrastructure Automation
+                    </h2>
+
+                    <p>
+                        Explored agentic AI-assisted infrastructure automation
+                        using Claude Code, custom skills, specialist subagents
+                        and Model Context Protocol (MCP) integrations to support
+                        infrastructure engineering workflows. Used Terraform
+                        to provision AWS infrastructure for a static portfolio
+                        website hosted on Amazon S3 and distributed through
+                        Amazon CloudFront. Incorporated infrastructure security,
+                        cost reviews and automation safety checks.
+                    </p>
+
+                    <div class="stack">
+                        <span>AWS</span>
+                        <span>Terraform</span>
+                        <span>Claude Code</span>
+                        <span>Agentic AI</span>
+                        <span>MCP</span>
+                        <span>Amazon S3</span>
+                        <span>CloudFront</span>
+                        <span>Infrastructure as Code</span>
+                        <span>DevSecOps</span>
+                        <span>Automation</span>
+                    </div>
+
+                    <div class="project-links">
+
+                        <a
+                            href="https://github.com/slim274/Ultimate-Agentic-DevOps-with-Claude-Code"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link">
+                            GitHub Repository ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
-      </div>
-    </div>
+
+    </main>
 
 
-
-    <!-- PROJECT 1 -->
-    <div class="project-row">
-      <img src="images/courses.png" alt="LearnFlow LMS">
-
-      <div class="project-content">
-        <h3>LearnFlow - Learning Management System</h3>
-
-        <p>
-          Developed the frontend and SEO strategy for a Learning Management System (LMS), creating a responsive user
-          experience for course discovery, enrollment, and content delivery while implementing on-page SEO best
-          practices to improve visibility and organic traffic.
-        </p>
-
-        <div class="stack">
-          <span>ReactJS</span>
-          <span>Firebase</span>
-          <span>Frontend Development</span>
-          <span>Technical SEO</span>
-          <span>Responsive Design</span>
-          <span>UI/UX</span>
-        </div>
-      </div>
-    </div>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Ahmed Ibrahim. All Rights Reserved.</p>
+    </footer>
 
 
+    <!-- MOBILE NAVIGATION -->
+    <script>
 
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
 
+        menuToggle.addEventListener("click", function () {
 
-    <!-- PROJECT 1 -->
-    <div class="project-row">
-      <img src="images/swiftdrop.png" alt="SwiftDrop">
+            navLinks.classList.toggle("active");
 
-      <div class="project-content">
-        <h3>SwiftDrop Abuja Marketing Strategy</h3>
+            const expanded = navLinks.classList.contains("active");
 
-        <p>
-          Developed a full digital marketing strategy for a logistics startup,
-          focusing on trust, visibility, and customer conversion.
-        </p>
+            menuToggle.setAttribute("aria-expanded", expanded);
 
-        <div class="stack">
-          <span>Marketing Strategy</span>
-          <span>Paid Ads</span>
-          <span>Customer Research</span>
-          <span>Conversion Optimization</span>
-        </div>
-      </div>
-    </div>
+        });
 
+        document.querySelectorAll(".nav-links a").forEach(function (link) {
 
+            link.addEventListener("click", function () {
 
+                navLinks.classList.remove("active");
 
-    <!-- PROJECT 2 -->
-    <div class="project-row">
-      <img src="images/wonder.png" alt="Wonderbuild">
+                menuToggle.setAttribute("aria-expanded", "false");
 
-      <div class="project-content">
-        <h3>Wonderbuild Digital Strategy</h3>
+            });
 
-        <p>
-          Created a digital marketing strategy focused on lead generation,
-          brand positioning, and thought leadership.
-        </p>
+        });
 
-        <div class="stack">
-          <span>Content Strategy</span>
-          <span>Lead Generation</span>
-          <span>Branding</span>
-          <span>B2B Marketing</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 3 -->
-    <div class="project-row">
-      <img src="images/cjr.png" alt="Fashion Campaign">
-
-      <div class="project-content">
-        <h3>Fashion Brand Campaign</h3>
-
-        <p>
-          Developed a complete social media campaign including content planning,
-          ads strategy, KPIs, and performance tracking.
-        </p>
-
-        <div class="stack">
-          <span>Social Media</span>
-          <span>Ads Campaign</span>
-          <span>Content Planning</span>
-          <span>KPI Tracking</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 4 -->
-    <div class="project-row">
-      <img src="images/tolbert.png" alt="Tolbert Specialist Hospital">
-
-      <div class="project-content">
-        <a href="https://tolbertspecialisthospital.com" target="_blank" class="project-link">
-          <h3>Hospital Website Optimization ↗</h3>
-        </a>
-
-        <p>
-          Managed and optimized the hospital website, improving user experience,
-          SEO performance, and accessibility. Implemented content optimization and
-          performance improvements to enhance engagement.
-        </p>
-
-        <div class="stack">
-          <span>Web Development</span>
-          <span>SEO</span>
-          <span>Performance Optimization</span>
-          <span>Content Management</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- PROJECT 5 (REAL SITE) -->
-    <div class="project-row">
-      <img src="images/estate.png" alt="Real Estate Website">
-
-      <div class="project-content">
-        <a href="https://govershelter.com/" target="_blank" class="project-link">
-          <h3>Real Estate Website Development ↗</h3>
-        </a>
-
-        <p>
-          Designed and developed a responsive real estate website with SEO optimization,
-          improving user experience and online visibility.
-        </p>
-
-        <div class="stack">
-          <span>Web Development</span>
-          <span>SEO</span>
-          <span>UI/UX</span>
-          <span>Performance</span>
-        </div>
-      </div>
-    </div>
-
-  </section>
-
-  <!-- SCRIPT -->
-  <script>
-    function toggleMenu(icon) {
-      icon.classList.toggle("active");
-      document.getElementById("navMenu").classList.toggle("active");
-    }
-  </script>
+    </script>
 
 </body>
 

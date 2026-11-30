@@ -1,89 +1,320 @@
-/* SECTION */
-.projects {
-  padding: 100px 20px 60px;
-  max-width: 1100px;
-  margin: auto;
-}
 
-/* TITLE */
-.projects h2 {
-  margin-bottom: 10px;
-}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-/* INTRO */
-.project-intro {
-  color: #aaa;
-  max-width: 650px;
-  margin-bottom: 50px;
-  line-height: 1.6;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-/* ROW */
-.project-row {
-  display: flex;
-  align-items: center;
-  gap: 50px;
-  margin-bottom: 80px;
-}
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0B0E19;
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
 
-/* IMAGE */
-.project-row img {
-  width: 320px;
-  border-radius: 12px;
-  transition: 0.3s;
-}
+        /* NAVIGATION */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 4%;
+            background: #0B0E19;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
 
-/* HOVER */
-.project-row img:hover {
-  transform: scale(1.05);
-}
+        .logo {
+            font-size: 17px;
+            font-weight: 700;
+            color: #ffffff;
+            text-decoration: none;
+            white-space: nowrap;
+        }
 
-/* CONTENT */
-.project-content {
-  flex: 1;
-}
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
 
-/* TEXT */
-.project-content p {
-  color: #aaa;
-  line-height: 1.7;
-}
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s ease;
+        }
 
-/* STACK */
-.stack {
-  margin-top: 18px;
-}
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: #00FFD5;
+        }
 
-.stack span {
-  display: inline-block;
-  background: rgba(0,255,213,0.08);
-  border: 1px solid #00ffd5;
-  color: #00ffd5;
-  padding: 6px 12px;
-  margin: 6px 6px 0 0;
-  border-radius: 20px;
-  font-size: 12px;
-}
+        .nav-links .download-cv {
+            background: #00FFD5;
+            color: #0B0E19;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
 
-/* LINK */
-.project-link {
-  text-decoration: none;
-  color: white;
-}
+        .nav-links .download-cv:hover {
+            background: #00d9b5;
+            color: #0B0E19;
+        }
 
-.project-link:hover {
-  color: #00ffd5;
-}
+        .menu-toggle {
+            display: none;
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            font-size: 26px;
+            cursor: pointer;
+        }
 
-/* MOBILE */
-@media (max-width: 768px) {
-  .project-row {
-    flex-direction: column;
-    text-align: center;
-    gap: 25px;
-  }
+        /* MAIN PROJECT SECTION */
+        .projects-section {
+            background: #0B0E19;
+            padding: 100px 5% 60px;
+            min-height: 100vh;
+        }
 
-  .project-row img {
-    width: 100%;
-  }
-}
+        .container {
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        /* SECTION INTRO */
+        .section-heading {
+            margin-bottom: 50px;
+        }
+
+        .section-heading h1 {
+            color: #ffffff;
+            font-size: 25px;
+            font-weight: 700;
+            margin-bottom: 7px;
+        }
+
+        .section-heading p {
+            max-width: 650px;
+            color: #aeb9ca;
+            font-size: 16px;
+            line-height: 1.65;
+        }
+
+        /* PROJECT LAYOUT */
+        .project-row {
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 25px;
+            align-items: start;
+            margin-bottom: 35px;
+            background: transparent;
+            border: none;
+            box-shadow: none;
+        }
+
+        /* PROJECT VISUAL */
+        .project-visual {
+            width: 220px;
+            min-height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #10283e, #1b5b75);
+            color: #ffffff;
+            font-size: 19px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            line-height: 1.5;
+        }
+
+        /* PROJECT INFORMATION */
+        .project-content {
+            min-width: 0;
+        }
+
+        .project-content h2 {
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 2px;
+            line-height: 1.5;
+        }
+
+        .project-content p {
+            color: #aeb9ca;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .project-content ul {
+            padding-left: 20px;
+            margin: 10px 0 15px;
+            color: #aeb9ca;
+            font-size: 14px;
+        }
+
+        .project-content li {
+            margin-bottom: 5px;
+        }
+
+        /* TECHNOLOGY TAGS */
+        .stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 12px;
+            margin-top: 18px;
+        }
+
+        .stack span {
+            display: inline-block;
+            padding: 5px 12px;
+            border: 1px solid #00FFD5;
+            border-radius: 20px;
+            background: transparent;
+            color: #00FFD5;
+            font-size: 12px;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        /* PROJECT LINKS */
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .project-link {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .project-link:hover {
+            color: #00FFD5;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0B0E19;
+            color: #aeb9ca;
+            text-align: center;
+            padding: 25px 10px;
+            font-size: 13px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* TABLET */
+        @media (max-width: 900px) {
+            .projects-section {
+                padding: 75px 5% 50px;
+            }
+
+            .project-row {
+                grid-template-columns: 190px minmax(0, 1fr);
+                gap: 20px;
+            }
+
+            .project-visual {
+                width: 190px;
+                min-height: 150px;
+                font-size: 17px;
+            }
+
+            .project-content p {
+                font-size: 15px;
+            }
+        }
+
+        /* MOBILE */
+        @media (max-width: 650px) {
+            .navbar {
+                padding: 15px 5%;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                position: absolute;
+                top: 58px;
+                left: 0;
+                width: 100%;
+                padding: 22px 5%;
+                background: #0B0E19;
+                border-top: 1px solid rgba(255, 255, 255, 0.08);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .projects-section {
+                padding: 55px 6% 40px;
+            }
+
+            .section-heading {
+                margin-bottom: 35px;
+            }
+
+            .section-heading h1 {
+                font-size: 23px;
+            }
+
+            .section-heading p {
+                font-size: 14px;
+            }
+
+            .project-row {
+                grid-template-columns: 1fr;
+                gap: 18px;
+                margin-bottom: 45px;
+            }
+
+            .project-visual {
+                width: 100%;
+                min-height: 130px;
+                font-size: 18px;
+            }
+
+            .project-content h2 {
+                font-size: 17px;
+            }
+
+            .project-content p {
+                font-size: 14px;
+            }
+
+            .project-content ul {
+                font-size: 13px;
+            }
+
+            .stack {
+                gap: 8px;
+            }
+
+            .stack span {
+                font-size: 11px;
+                padding: 5px 10px;
+            }
+        }
+   
